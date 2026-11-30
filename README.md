@@ -20,3 +20,28 @@ A Windows a letöltött `.ps1` fájlokra `Zone.Identifier` (MOTW) adatfolyamot t
 
   # Egyetlen fájl feloldása:
   Unblock-File -Path "C:\Utvonal\A\Fajlhoz\1_UjFiok.ps1"
+Teljes környezet: MotwCleaner
+
+2. Konfiguráció (config.json)
+Szerkeszd a config.json fájlt (UTF-8 kódolással):
+
+JSON
+
+
+{
+  "UjFelhasznalonev": "User1",
+  "TeljesNev": "User Anna",
+  "Leiras": "Helyi rendszergazdai fiok",
+  "Jelszo": "asdfg12345",
+  "MasodikSzkriptNev": "2_RegiTorles.ps1",
+  "KijelentkezesVarakozasMp": 5,
+  "KijelentkezesnelJelszoKiirasa": true
+}
+3. Futtatási sorrend
+Helyezd az 1_UjFiok.ps1, a 2_RegiTorles.ps1 és a config.json fájlokat egy közös mappába (pl. C:\Temp).
+
+Futtasd az 1_UjFiok.ps1 szkriptet rendszergazdaként. A szkript létrehozza a fiókot, beállítja a bejelentkező üzenetet, átmásolja a 2_RegiTorles.ps1 és config.json fájlokat az új fiók Asztalára, majd kijelentkeztet.
+
+Lépj be az új fiókkal, és futtasd az Asztalról a 2_RegiTorles.ps1 szkriptet.
+
+A szkript törli a régi fiókokat és profiljaikat, üríti a Lomtárat, törli a bejelentkező üzenetet, beállítja a kötelező jelszóváltoztatást, majd rákérdez a cipher /w:C futtatására és a szkript önmagának törlésére.
