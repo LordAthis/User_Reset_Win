@@ -23,7 +23,7 @@ Get-ChildItem -Path "." -Recurse | Unblock-File
 Unblock-File -Path "C:\Utvonal\A\Fajlhoz\Starter.ps1"
 ```
 
-* **Teljes jobb klikkes környezet:** [MotwCleaner](https://github.com/LordAthis/MotwCleaner)
+* **Teljes jobb klikkes (Telepíthető) környezet:** [MotwCleaner](https://github.com/LordAthis/MotwCleaner)
 
 ---
 
